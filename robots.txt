@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mebel-osh.github.io/izi/sitemap.xml
